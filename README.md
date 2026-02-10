@@ -233,9 +233,11 @@ mutation {
 }
 ```
 
----
 
-## 1️⃣ Qué es un Interceptor en NestJS
+<hr style="border: 5px solid #281fa2; margin: 20px 0;">
+
+
+## 1️⃣ ¿Qué hace nuestro interceptor?
 
 Un **interceptor** es una especie de “middleware avanzado” que:
 
