@@ -5,6 +5,7 @@ import { AuthPayload } from './dto/auth.payload';
 import { UseInterceptors } from '@nestjs/common';
 import { LoggingInterceptor } from 'src/common/interceptors/logging.interceptor';
 
+
 @Resolver()
 export class AuthResolver {
   constructor(private readonly authService: AuthService) {}
