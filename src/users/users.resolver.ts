@@ -7,6 +7,7 @@ import { NotFoundException, UseInterceptors } from '@nestjs/common';
 import { LoggingInterceptor } from 'src/common/interceptors/logging.interceptor';
 
 @Resolver(() => User)
+// @UseInterceptors(LoggingInterceptor)
 export class UsersResolver {
   constructor(private readonly usersService: UsersService) {}
 
